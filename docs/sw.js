@@ -1,28 +1,27 @@
 const CACHE_NAME = 'chronic-haven-v6';
 const urlsToCache = [
-  '/chronic-haven/',
-  '/chronic-haven/index.html',
-  '/chronic-haven/about/',
-  '/chronic-haven/community/',
-  '/chronic-haven/conditions/',
-  '/chronic-haven/resources/',
-  '/chronic-haven/symptoms/',
-  '/chronic-haven/treatments/',
-  '/chronic-haven/feedback/',
-  '/chronic-haven/tracker/',
-  '/chronic-haven/manifest.json',
-  '/chronic-haven/logo.png',
-  '/chronic-haven/favicon.ico',
-  '/chronic-haven/icons/icon-72x72.png',
-  '/chronic-haven/icons/icon-96x96.png',
-  '/chronic-haven/icons/icon-128x128.png',
-  '/chronic-haven/icons/icon-144x144.png',
-  '/chronic-haven/icons/icon-150x150.png',
-  '/chronic-haven/icons/icon-152x152.png',
-  '/chronic-haven/icons/icon-192x192.png',
-  '/chronic-haven/icons/icon-310x310.png',
-  '/chronic-haven/icons/icon-384x384.png',
-  '/chronic-haven/icons/icon-512x512.png',
+  '/',
+  '/index.html',
+  '/about/',
+  '/community/',
+  '/conditions/',
+  '/resources/',
+  '/symptoms/',
+  '/treatments/',
+  '/feedback/',
+  '/manifest.json',
+  '/logo.png',
+  '/favicon.ico',
+  '/icons/icon-72x72.png',
+  '/icons/icon-96x96.png',
+  '/icons/icon-128x128.png',
+  '/icons/icon-144x144.png',
+  '/icons/icon-150x150.png',
+  '/icons/icon-152x152.png',
+  '/icons/icon-192x192.png',
+  '/icons/icon-310x310.png',
+  '/icons/icon-384x384.png',
+  '/icons/icon-512x512.png',
 ];
 
 // Install event - cache assets
@@ -99,7 +98,7 @@ self.addEventListener('fetch', (event) => {
       .catch(() => {
         // Return a fallback for navigation requests
         if (event.request.mode === 'navigate') {
-          return caches.match('/chronic-haven/index.html');
+          return caches.match('/index.html');
         }
       })
   );

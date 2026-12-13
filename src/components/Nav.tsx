@@ -10,7 +10,7 @@ const Nav = () => {
     // Register service worker
     if (typeof window !== 'undefined' && 'serviceWorker' in navigator) {
       window.addEventListener('load', () => {
-        navigator.serviceWorker.register('/chronic-haven/sw.js')
+        navigator.serviceWorker.register('/sw.js')
           .then((registration) => {
             console.log('SW registered:', registration.scope);
           })
@@ -49,7 +49,7 @@ const Nav = () => {
           <div className="flex justify-center mb-3 lg:mb-0">
             <Link href="/" aria-label="Chronic Haven Home">
               <img
-                src="/chronic-haven/logo.png"
+                src="/logo.png"
                 alt="Chronic Haven Logo"
                 className="website-logo cursor-pointer hover:opacity-90 transition-opacity"
               />
